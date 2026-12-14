@@ -1,0 +1,20 @@
+{
+  "package": {
+    "arm64_simulator": true,
+    "cdn_url": "https://sdkres.sigmob.cn/ToBid/ios/spm/rc/sha256/435dc3696ced44a447a1e4e867316dbe96b2833935eeb1a7557f4c6b018378aa/WindMillMSAdAdapter.xcframework.zip",
+    "filename": "WindMillMSAdAdapter.xcframework.zip",
+    "files": {
+      "Package.swift": "c4fadfcfe903cb76778a8f92a167a55cf3629416ceba5b0f93a1df87026303b5",
+      "Sources/MSAdAdapterSupport/Support.swift": "2bf5d2212d36b2b026c9588ed986d3e925faacdecedc5c06363709c490e7cc37"
+    },
+    "product": "MSAdAdapter",
+    "repo": "WindMillMSAdAdapter-RC-spm",
+    "sha256": "435dc3696ced44a447a1e4e867316dbe96b2833935eeb1a7557f4c6b018378aa",
+    "tag": "5.12.0",
+    "url": "https://github.com/sigmob-sdk/WindMillMSAdAdapter-RC-spm.git"
+  },
+  "plan_sha256": "f9b86984b5603733f2f9d9ba3815b0ee849052b77a09426cf009f31922c9efa9",
+  "sdk_version": "5.12.0",
+  "source_commit": "c9cf84f83fbb39477ec8fb89d9d820c4b5ab69b6",
+  "status": "rc"
+}
